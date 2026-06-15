@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Han junyoung</h1>
-<h3 align="center">A passionate Cloud developer from MJC</h3>
+<h1 align="center">Hi 👋, I'm 한준영</h1>
+<h3 align="center">A passionate Cloud Engineer from 명지전문대</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
